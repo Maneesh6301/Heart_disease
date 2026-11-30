@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+myenv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# ML model files (optional)
+*.pkl
+
+# IDE
+.vscode/
+
+# Logs
+logs/
+*.log
