@@ -1,3 +1,4 @@
+README.md
 setup.py
 Disease.egg-info/PKG-INFO
 Disease.egg-info/SOURCES.txt
