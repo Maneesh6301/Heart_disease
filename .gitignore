@@ -19,3 +19,5 @@ __pycache__/
 # Logs
 logs/
 *.log
+#saved model
+classifier.keras
