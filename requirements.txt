@@ -7,4 +7,5 @@ seaborn
 keras
 fastapi
 uvicorn
+sqlalchemy
 -e .
