@@ -8,4 +8,5 @@ keras
 fastapi
 uvicorn
 sqlalchemy
+mysql
 -e .
