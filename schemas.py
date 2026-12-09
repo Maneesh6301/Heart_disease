@@ -14,7 +14,6 @@ class Patient(BaseModel):
     slope:int
     ca:int
     thal:int
-    target:int
 
 
 class predict(BaseModel):
