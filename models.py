@@ -3,7 +3,7 @@ from sqlalchemy.orm import Mapped,mapped_column,relationship
 from database import Base
 
 class Patient(Base):
-    __tablename__="Patinets"
+    __tablename__="Patients"
     Patient_id:Mapped[int]=mapped_column(Integer,primary_key=True,index=True)
     age:Mapped[int]=mapped_column(Integer)
     sex:Mapped[int]=mapped_column(Integer)

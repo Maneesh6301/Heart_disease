@@ -1,6 +1,6 @@
 from pydantic import BaseModel,ConfigDict
 
-class Patient(BaseModel):
+class Patient_details(BaseModel):
     age:int
     sex:int
     cp:int
@@ -16,7 +16,7 @@ class Patient(BaseModel):
     thal:int
 
 
-class predict(BaseModel):
+class Predict(BaseModel):
     Prediction:int
     model_config=ConfigDict(from_attributes=True)
     

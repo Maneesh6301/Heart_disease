@@ -9,3 +9,5 @@ fastapi
 uvicorn
 sqlalchemy
 mysql
+pymysql
+tensorflow
