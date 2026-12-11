@@ -20,7 +20,31 @@ def prediction(patient:Patient_details,db:Session=Depends(get_db)):
     db.add(new_patient)
     db.commit()
     db.refresh(new_patient)
-    return new_patient
+    features=[
+        new_patient.age,
+        new_patient.sex,
+        new_patient.cp,
+        new_patient.trestbps,
+        new_patient.chol,
+        new_patient.fbs,
+        new_patient.restecg,
+        new_patient.thalach,
+        new_patient.exang,
+        new_patient.oldpeak,
+        new_patient.slope,
+        new_patient.ca,
+        new_patient.thal
+    ]
+    result=classifier.predict([features])
+
+    prediction_result=int(result[0][0]>=0.5)
+
+    return {
+        "Patient_id":new_patient.id,
+        "Prediction":prediction_result,
+        "result":"Heart Disease Detected" if prediction_result ==1 else "No Heart Disease"
+    }
+
 
 @app.get("/deatils")
 
