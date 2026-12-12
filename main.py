@@ -13,7 +13,7 @@ classifier = load_model("classifier.keras")
 app=FastAPI()
 
 
-@app.post("/result")
+@app.post("/result",status_code=status.HTTP_202_ACCEPTED)
 
 def prediction(patient:Patient_details,db:Session=Depends(get_db)):
     new_patient=Patient(**patient.model_dump())
@@ -46,9 +46,8 @@ def prediction(patient:Patient_details,db:Session=Depends(get_db)):
     }
 
 
-@app.get("/deatils")
+@app.get("/deatils",response_model=Predict,status_code=status.HTTP_202_ACCEPTED)
 
 def get_patient_details(db:Session=Depends(get_db)):
     patients=db.query(Patient).all()
     return patients
-
