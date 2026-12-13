@@ -17,3 +17,19 @@ Develop REST APIs using FastAPI.
 Store and manage patient information using SQLAlchemy and a database.
 
 Provide prediction results through API endpoints.
+
+
+
+ Application Workflow
+
+User submits patient medical information through an API request.
+
+FastAPI receives and validates the input data.
+
+The input is passed to the trained ANN model.
+
+The model generates a prediction.
+
+SQLAlchemy manages database operations.
+
+The API returns the prediction result as a JSON response.
