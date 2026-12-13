@@ -20,7 +20,7 @@ Provide prediction results through API endpoints.
 
 
 
- Application Workflow
+⚙️ Application Workflow
 
 User submits patient medical information through an API request.
 
