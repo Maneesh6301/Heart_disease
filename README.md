@@ -33,3 +33,29 @@ The model generates a prediction.
 SQLAlchemy manages database operations.
 
 The API returns the prediction result as a JSON response.
+
+🧠 Deep Learning Model
+
+The project uses an Artificial Neural Network (ANN) for binary classification.
+
+Model Architecture
+
+Input Layer: 13 input features
+
+Hidden Layer 1: 8 neurons with ReLU activation
+
+Hidden Layer 2: 14 neurons with ReLU activation
+
+Output Layer: 1 neuron with Sigmoid activation
+
+Model Configuration
+
+Optimizer: Adam
+
+Loss Function: Binary Crossentropy
+
+Activation Functions: ReLU and Sigmoid
+
+Output: Binary Classification
+
+The sigmoid output produces a probability between 0 and 1. A threshold of 0.5 is used to classify the prediction.
