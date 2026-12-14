@@ -51,3 +51,4 @@ def prediction(patient:Patient_details,db:Session=Depends(get_db)):
 def get_patient_details(db:Session=Depends(get_db)):
     patients=db.query(Patient).all()
     return patients
+
